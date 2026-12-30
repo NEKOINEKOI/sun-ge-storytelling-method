@@ -1,5 +1,9 @@
 # sun-ge-storytelling-method
 
+<!-- TOMOAI:LANG:BEGIN -->
+**中文** · [English](README.en.md)
+<!-- TOMOAI:LANG:END -->
+
 孙哥传播学大师故事写作方法——把一个故事写成孙哥那种讲法。故事可以是已经写好的，也可以还只是个念头。
 
 数字代替形容词，留白代替抒情，最疼的地方一笔带过，结尾不点题。
@@ -88,33 +92,24 @@ git clone https://github.com/NEKOINEKOI/sun-ge-storytelling-method ~/.workbuddy/
 
 改完按 `references/rewrite-protocol.md` 末尾的 10 分制表打分，重点查三处签名招（工序式亲密、母题进化、第三方装置）是否到位，以及任何编造数字（一票否决）。
 
-
+<!-- TOMOAI:FOOTER:BEGIN -->
 ---
 
-## 关注公众号
+## 关于作者与许可
+
+我是智井（TOMOAI），AI 自媒体博主，运营微信公众号「智井AI」与同名视频号，内容以 AI 工具测评和实战方法为主。
+
+本项目及 TOMOAI 其他开放项目**仅供个人学习与自用，禁止商用**（包括但不限于销售、出租、集成进付费产品、对外提供有偿服务、在商业环境中使用）。第三方依赖、工具与素材遵循各自许可。完整条款见 [LICENSE](LICENSE)。
 
 <div align="center">
 
-**扫码关注公众号「智井AI」**
+| 微信公众号 · 智井AI | 微信视频号 · 智井AI |
+| :---: | :---: |
+| <img src="assets/brand/wechat-public-account.png" alt="智井AI 公众号二维码" width="220" /> | <img src="assets/brand/video-channel.png" alt="智井AI 视频号二维码" width="220" /> |
 
-<img src="https://raw.githubusercontent.com/NEKOINEKOI/tomoai-skills/main/docs/zhijing-ai-qrcode.png" alt="智井AI 公众号二维码" width="240" />
+扫码关注，获取 AI 工具测评与实战更新。项目对你有帮助，可以给个 Star。
 
-</div>
-
-## 许可协议
-
-本项目仅用于**个人学习与研究**，**禁止任何形式的商业使用**。
-
-- ✅ **允许**：个人学习、研究、复制、修改、非商业性分享
-- ❌ **禁止**：销售、出租、集成到付费产品、提供有偿服务、任何商业环境使用
-- 📋 **要求**：保留原作者署名
-
-商用授权请联系作者。详见 [LICENSE](LICENSE)。
-
----
-
-<div align="center">
-
-Made by [@NEKOINEKOI](https://github.com/NEKOINEKOI)
+[@NEKOINEKOI](https://github.com/NEKOINEKOI) · 智井AI · TOMOAI
 
 </div>
+<!-- TOMOAI:FOOTER:END -->
